@@ -1,0 +1,7 @@
+{
+  "name": "Campaign Allocation Workbench",
+  "description": "Marketing budget allocation, evidence verification, A/B comparison analysis, and creative inspection workbench across 30 client campaigns.",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

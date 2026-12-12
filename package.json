@@ -1,0 +1,15 @@
+{
+  "name": "campaign-allocation-workbench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "code"
+  ],
+  "scripts": {
+    "dev": "npm --prefix code run dev",
+    "build": "npm --prefix code run build",
+    "start": "npm --prefix code run start",
+    "lint": "npm --prefix code run lint"
+  }
+}
